@@ -1,4 +1,4 @@
-# 2D Fighter Game — MVC + 6 Design Patterns
+# 2D Fighter Game -structural- Design Patterns
 
 This project combines the three creational patterns from the original version with three behavioural patterns:
 
