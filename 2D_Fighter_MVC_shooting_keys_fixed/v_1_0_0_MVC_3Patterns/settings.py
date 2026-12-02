@@ -1,0 +1,33 @@
+"""Central configuration for the 2D Fighter Game (MVC + 3 Creational Design Patterns)."""
+WIDTH = 800
+HEIGHT = 600
+FPS = 60
+CAPTION = "2D Fighter Game - MVC + 6 Design Patterns"
+
+BLACK = (20, 20, 30)
+WHITE = (255, 255, 255)
+GREEN = (50, 220, 100)
+RED = (230, 60, 60)
+GOLD = (255, 215, 0)
+CYAN = (80, 230, 255)
+PLAYER_BLUE = (50, 150, 255)
+
+PLAYER_START = (100, 300)
+PLAYER_SIZE = (132, 190)
+MONSTER_SIZE = (260, 200)
+ITEM_SIZE = (36, 36)
+
+PLAYER_SPEED = 5
+MONSTER_SPEED = 2
+INITIAL_HEALTH = 5
+
+# Fire whip mechanics
+WHIP_RANGE = 230
+WHIP_COOLDOWN = 58
+WHIP_ATTACK_DURATION = 34
+
+# Projectile and lightning abilities
+BULLET_SPEED = 11
+BULLET_COOLDOWN = 16
+LIGHTNING_COOLDOWN = 240
+LIGHTNING_RANGE = 520
